@@ -1,0 +1,4576 @@
+{
+  "version": 8,
+  "name": "Munros",
+  "metadata": {
+    "description": "The Munros - Scottish mountains over 914.4m (3000 feet). Extracted from The Database of British and Irish Hills."
+  },
+  "sources": {
+    "munros": {
+      "type": "geojson",
+      "data": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.003833,
+                56.796928
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1344.5,
+              "number": null,
+              "description": "County Top of Highland"
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.669433,
+                57.070438
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1309.0,
+              "number": null,
+              "description": "County Top of Grampian"
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.728722,
+                57.078369
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1296.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.711107,
+                57.05447
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1291.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.72613,
+                57.058441
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1258.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.644811,
+                57.116787
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1244.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.954431,
+                56.800076
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1234.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.962054,
+                56.813011
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1221.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.986925,
+                56.805325
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1220.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.221184,
+                56.545013
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1214.0,
+              "number": null,
+              "description": "County Top of Tayside"
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.499704,
+                57.087662
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1197.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.115434,
+                57.287777
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1183.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.611799,
+                57.095921
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1182.9,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.120574,
+                57.279865
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1179.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.849936,
+                56.823864
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1177.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.54042,
+                56.386036
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1174.0,
+              "number": null,
+              "description": "County Top of Central"
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.434761,
+                57.099419
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1171.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.53607,
+                56.370804
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1165.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.72413,
+                57.009941
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1157.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.245603,
+                56.960339
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1156.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.62234,
+                57.062874
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1155.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.223037,
+                57.254978
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1151.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.060034,
+                57.369377
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1151.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.029644,
+                56.642849
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1149.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.465408,
+                56.813873
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1148.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.510045,
+                56.837914
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1132.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.926105,
+                56.754433
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1130.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.810822,
+                56.397099
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1130.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.105035,
+                57.362495
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1129.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.602401,
+                56.952106
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1128.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.13214,
+                56.426926
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1127.0,
+              "number": null,
+              "description": "County Top of Strathclyde"
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.208037,
+                56.566204
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1123.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.688339,
+                56.83992
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1121.9,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.155148,
+                57.184307
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1120.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.811188,
+                57.068634
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1118.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.216588,
+                56.560177
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1117.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.885202,
+                56.810955
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1116.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.529493,
+                56.833572
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1115.7,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.774023,
+                56.818268
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1115.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.750418,
+                57.026863
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1113.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.049271,
+                57.299622
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1112.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.273049,
+                56.945847
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1109.9,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.095732,
+                57.177692
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1109.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.852389,
+                56.612301
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1108.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.017058,
+                57.700191
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1108.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.760513,
+                56.823772
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1105.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.542394,
+                56.825329
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1103.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.237299,
+                56.536087
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1103.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.155998,
+                57.205521
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1102.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.872298,
+                56.614529
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1099.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.003999,
+                56.755997
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1099.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.904254,
+                56.800507
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1094.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.048547,
+                57.696342
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1093.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.585052,
+                57.13829
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1090.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.88241,
+                56.568184
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1090.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.510002,
+                56.869602
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1087.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.929869,
+                57.786407
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1084.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.100539,
+                56.667023
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1083.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.904068,
+                57.444355
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1083.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.577771,
+                57.093361
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1083.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.647937,
+                56.560467
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1080.6,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.050106,
+                56.539021
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1078.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.579535,
+                56.510353
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1077.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.722471,
+                56.502964
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1076.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.010593,
+                56.638405
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1072.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.729837,
+                56.831161
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1070.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.15891,
+                57.350296
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1069.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.253792,
+                56.541031
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1069.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.368576,
+                56.873135
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1068.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.347936,
+                57.196209
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1067.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.338994,
+                56.894257
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1064.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.252072,
+                57.807152
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1062.5,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.259748,
+                57.800785
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1058.6,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.463893,
+                57.564259
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1055.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.940193,
+                56.743771
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1054.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.586062,
+                56.964111
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1054.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.000263,
+                57.309296
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1054.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.189606,
+                57.452557
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1053.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.653944,
+                56.928711
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1052.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.558499,
+                56.865833
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1051.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.942091,
+                57.449745
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1049.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.457555,
+                56.897839
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1049.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.614338,
+                56.489605
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1047.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.30356,
+                56.943043
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1047.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.5796,
+                57.678955
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1046.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.661146,
+                56.830162
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1046.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.576467,
+                56.356518
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1045.9,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.568565,
+                56.895069
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1045.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.980119,
+                56.555004
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1044.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.301664,
+                56.52174
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1043.5,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.145917,
+                56.634727
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1042.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.457155,
+                57.013523
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1040.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.416974,
+                56.525894
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1039.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.694844,
+                56.551971
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1038.5,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.658735,
+                57.036942
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1037.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.252481,
+                57.177895
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1036.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.23834,
+                57.097237
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1035.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.455028,
+                56.85532
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1034.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.283823,
+                57.221062
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1032.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.983696,
+                56.74181
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1031.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.226396,
+                56.622681
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1029.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.595608,
+                56.876652
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1029.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.775801,
+                56.389359
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1029.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.330738,
+                57.105644
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1027.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.337437,
+                57.180992
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1027.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.619499,
+                56.454651
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1025.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.171815,
+                56.654003
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1024.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.49285,
+                57.560955
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1023.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.900639,
+                56.646309
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1021.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.592043,
+                57.075336
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1020.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.221602,
+                57.124714
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1019.5,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.430966,
+                56.813354
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1019.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.841601,
+                57.011955
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1019.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.357465,
+                56.908356
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1019.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.271647,
+                57.70908
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1015.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.444639,
+                57.008629
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1013.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.278744,
+                56.927803
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1012.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.415017,
+                57.16246
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1011.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.81747,
+                56.236908
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1011.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.330234,
+                56.835548
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1011.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.281835,
+                57.13694
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1010.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.895763,
+                56.750103
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1010.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.429756,
+                57.593796
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1010.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.884048,
+                56.877422
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1008.7,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.7547,
+                56.932003
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1006.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.515623,
+                56.978859
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1006.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.130219,
+                57.306072
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1005.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.111305,
+                57.464546
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1004.9,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.297831,
+                57.1413
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1004.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.689122,
+                57.035801
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1004.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.714277,
+                56.530205
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1004.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.354491,
+                57.028511
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1003.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.349527,
+                57.189106
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1002.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.091389,
+                57.191872
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1002.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.159883,
+                56.567509
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1001.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.198062,
+                56.650578
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1001.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.229425,
+                57.173149
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 1001.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.20822,
+                57.451096
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 999.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.091625,
+                56.431412
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 999.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.030651,
+                56.743778
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 999.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.09203,
+                57.692108
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 999.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.249408,
+                56.919231
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 998.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.858506,
+                58.138222
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 998.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.129038,
+                57.69384
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 997.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.005544,
+                56.542519
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 997.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.19392,
+                57.089035
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 996.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.624684,
+                56.338688
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 995.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.801976,
+                56.935993
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 994.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.080385,
+                56.619892
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 994.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.404008,
+                57.582157
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 993.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.024853,
+                57.363369
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 993.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.852777,
+                57.441563
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 993.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.22443,
+                57.206669
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 992.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.880248,
+                57.452396
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 992.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.298114,
+                56.828526
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 991.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.266207,
+                57.718597
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 989.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.026947,
+                56.450439
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 989.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.388091,
+                56.85471
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 988.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.883811,
+                58.135738
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 987.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.28483,
+                56.936275
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 987.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.223956,
+                57.413155
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 987.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.183147,
+                57.126873
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 987.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.573063,
+                57.590881
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 986.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.235105,
+                57.213341
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 986.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.219787,
+                56.342766
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 985.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.186656,
+                57.283466
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 982.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.966521,
+                56.759224
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 981.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.969326,
+                56.750824
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 981.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.129065,
+                56.620701
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 981.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.347351,
+                57.667236
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 981.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.252962,
+                57.127636
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 980.3,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.068843,
+                56.449875
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 980.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.209321,
+                57.199314
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 979.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.695232,
+                56.831814
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 979.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.743507,
+                56.391388
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 978.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.903712,
+                57.791126
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 978.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.934322,
+                57.798565
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 977.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.841187,
+                56.810726
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 977.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.744439,
+                56.807846
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 976.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.29099,
+                56.857071
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 975.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.237856,
+                56.329403
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 975.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.466954,
+                56.873142
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 975.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.633323,
+                56.190372
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 974.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.580009,
+                57.153885
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 974.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.234724,
+                57.227352
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 973.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.207796,
+                56.637463
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 968.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.347023,
+                57.719704
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 967.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.037451,
+                56.67947
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 967.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.014305,
+                56.424915
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 966.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.241923,
+                57.221031
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 965.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.193385,
+                57.248333
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 964.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.779966,
+                56.861042
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 963.5,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.389509,
+                56.93713
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 963.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.411451,
+                58.235245
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 962.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.408049,
+                57.498684
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 960.7,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.011541,
+                56.520306
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 960.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.470904,
+                56.570992
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 960.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.547137,
+                56.455795
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 959.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.105039,
+                56.601063
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 959.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.29827,
+                56.904812
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 958.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.211081,
+                57.24683
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 958.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.971056,
+                56.638241
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 958.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.292697,
+                56.893692
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 957.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.068466,
+                57.166019
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 957.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.281636,
+                57.181343
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 956.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.448852,
+                56.935802
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 956.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.546815,
+                56.772621
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 955.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.990087,
+                57.706161
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 954.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.951455,
+                56.629959
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 953.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.405741,
+                57.007229
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 953.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.646374,
+                56.534122
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 953.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.854212,
+                57.771858
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 953.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.003575,
+                56.680801
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 952.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.112895,
+                56.963932
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 951.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.984112,
+                57.680897
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 949.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.907032,
+                56.326748
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 948.5,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.224386,
+                57.209034
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 948.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.196865,
+                56.84808
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 947.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.160354,
+                57.12104
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 946.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.396935,
+                57.147167
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 946.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.546633,
+                57.031624
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 946.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.563646,
+                56.3423
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 945.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.253569,
+                57.092335
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 945.7,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.561216,
+                56.930614
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 945.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.838613,
+                56.573387
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 945.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.250778,
+                57.419785
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 945.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.513485,
+                56.902363
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 944.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.211708,
+                57.204964
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 944.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.75536,
+                56.274117
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 943.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.911376,
+                56.767067
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 943.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.60996,
+                56.332081
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 941.4,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.590205,
+                56.76001
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 941.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.174802,
+                56.911816
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 940.8,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.072688,
+                56.749947
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 939.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.513907,
+                57.048397
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 939.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -2.973969,
+                56.969826
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 939.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.929073,
+                57.007912
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 937.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.170671,
+                56.566315
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 937.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.291905,
+                57.70211
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 937.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.199164,
+                56.870476
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 936.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.660309,
+                56.789467
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 935.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.049036,
+                57.712933
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 934.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.203268,
+                57.248001
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 934.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.465849,
+                57.49176
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 933.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.103021,
+                57.61121
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 933.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.421537,
+                56.879578
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 933.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.641808,
+                56.325867
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 932.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.44891,
+                56.617313
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 932.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.553808,
+                57.055134
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 931.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.992384,
+                56.453938
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 931.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.17961,
+                57.109634
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 929.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.093499,
+                57.219635
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 929.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.246657,
+                56.849014
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 928.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.943203,
+                56.56126
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 928.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.170937,
+                57.499775
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 928.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.608179,
+                58.413155
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 927.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.789314,
+                56.221039
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 927.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.93453,
+                57.813549
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 927.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.211549,
+                57.195877
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 926.2,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.896932,
+                57.847385
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 926.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.400919,
+                57.512135
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 926.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.373893,
+                57.057491
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 926.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.259939,
+                56.566395
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 925.6,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.951994,
+                56.650009
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 925.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.485274,
+                56.899788
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 924.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.949817,
+                57.667683
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 923.9,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.04666,
+                57.681076
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 923.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.582211,
+                57.580582
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 922.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.171599,
+                57.257603
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 921.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.177308,
+                57.124439
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 920.3,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.495972,
+                56.453232
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 920.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.256131,
+                57.044949
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 919.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.329588,
+                57.726841
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 918.7,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -6.232217,
+                57.230938
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 918.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.334899,
+                57.147331
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 918.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.303991,
+                57.255157
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 918.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.931237,
+                56.989147
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 918.0,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.304841,
+                56.874508
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 917.1,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.835941,
+                56.390316
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 916.3,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.781951,
+                56.249874
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 915.76,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3.423613,
+                56.895775
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 915.3,
+              "number": null,
+              "description": ""
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -4.695069,
+                56.936005
+              ]
+            },
+            "properties": {
+              "name": "",
+              "elevation": 914.6,
+              "number": null,
+              "description": ""
+            }
+          }
+        ]
+      }
+    }
+  },
+  "layers": [
+    {
+      "id": "munros-circles",
+      "type": "circle",
+      "source": "munros",
+      "paint": {
+        "circle-radius": 6,
+        "circle-color": "#c80000",
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 2
+      }
+    },
+    {
+      "id": "munros-labels",
+      "type": "symbol",
+      "source": "munros",
+      "layout": {
+        "text-field": [
+          "concat",
+          [
+            "get",
+            "number"
+          ],
+          ". ",
+          [
+            "get",
+            "name"
+          ]
+        ],
+        "text-font": [
+          "Open Sans Bold",
+          "Arial Unicode MS Bold"
+        ],
+        "text-size": 11,
+        "text-offset": [
+          0,
+          1.5
+        ],
+        "text-anchor": "top"
+      },
+      "paint": {
+        "text-color": "#333333",
+        "text-halo-color": "#ffffff",
+        "text-halo-width": 2
+      }
+    }
+  ]
+}
